@@ -2,6 +2,12 @@ const SQUARE_COUNT = 3;
 const TIMER_SPEED = 10;
 const SPEED = 2;
 
+// Get Color Function
+function getColor() {
+    let colors = ["red", "blue", "green", "yellow", "purple", "orange"];
+    return colors[Math.floor(Math.random() * colors.length)];
+}
+
 //First Square
 const firstSquare = document.querySelector("#square");
 
