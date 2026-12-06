@@ -39,9 +39,13 @@ Array.from(box.children).forEach(
         setInterval(() => {
             if (x <= 0 || x >= 450) {
                 dx *= -1;
+                element.style.backgroundColor = getColor();//Added BG-Color change
+                element.style.borderColor = getColor();//Added Border-Color change
             };
             if (y <= 0 || y >= 350) {
                 dy *= -1;
+                element.style.backgroundColor = getColor();//same
+                element.style.borderColor = getColor();//same
             };
             x = x + dx;
             y = y + dy;
