@@ -27,6 +27,12 @@ for (let i = 0; i < SQUARE_COUNT; i++) {
     square.className = "square";
     square.style.left = "225px";
     square.style.top = "175px";
+
+
+    square.addEventListener("mouseover", () => {
+        square.src = "Orochimaru.jpg";
+    });//Added Orochimaru Mouseover! I custom sized it for 50x50px
+
     box.appendChild(square);
 }
 
