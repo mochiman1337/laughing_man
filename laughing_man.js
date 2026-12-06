@@ -33,6 +33,11 @@ for (let i = 0; i < SQUARE_COUNT; i++) {
         square.src = "Orochimaru.jpg";
     });//Added Orochimaru Mouseover! I custom sized it for 50x50px
 
+
+    square.addEventListener("mouseout", () => {
+        square.src = "laughing_man.jpg";
+    });//Added when mouse leaves box, laughing man returns
+
     box.appendChild(square);
 }
 
